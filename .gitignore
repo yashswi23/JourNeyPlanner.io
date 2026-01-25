@@ -1,0 +1,23 @@
+# Node / React
+node_modules/
+dist/
+.vite/
+*.log
+
+# Java / Maven
+target/
+*.iml
+.idea/
+*.class
+.mvn/wrapper/maven-wrapper.jar
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ignore all markdown files
+*.md
+
+# But keep README.md
+!README.md
